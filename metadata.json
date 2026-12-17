@@ -1,0 +1,6 @@
+{
+  "name": "Violet Music",
+  "description": "Personal local audio player with playlists, favorites, and a dark purple and navy cosmic interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
